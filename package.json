@@ -3,6 +3,12 @@
   "type": "module",
   "version": "0.0.1",
   "private": true,
+  "devEngines": {
+    "packageManager": {
+      "name": "pnpm",
+      "version": "12"
+    }
+  },
   "scripts": {
     "dev": "astro dev",
     "start": "astro dev",
