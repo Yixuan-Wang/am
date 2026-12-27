@@ -1,10 +1,10 @@
 html {
-  @apply bg-accent-100 @dark:bg-accent-900 text-plain h-full font-display;
+  @apply bg-accent-100 @dark:bg-accent-900 text-plain h-full font-text;
 }
 
 :root {
-  --font-display: "Inter Variable", "Noto Sans CJK SC", sans-serif;
-  --font-text: "IBM Plex Sans Variable", sans-serif;
+  --font-noto: "Noto Sans", sans-serif;
+  --font-text: "IBM Plex Sans", "Noto Sans CJK SC", sans-serif;
 }
 
 html {

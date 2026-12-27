@@ -30,8 +30,8 @@ export default defineConfig({
   transformers: [transformerDirectives(), transformerVariantGroup()],
   theme: {
     fontFamily: {
-      display: ['"Inter Variable"', '"Noto Sans CJK SC"', 'sans-serif'],
-      text: ['"IBM Plex Sans Variable"', 'sans-serif'],
+      noto: ['"Noto Sans"', 'sans-serif'],
+      text: ['"IBM Plex Sans"', '"Noto Sans CJK SC"', 'sans-serif'],
     },
     colors: {
       accent: {
@@ -93,7 +93,7 @@ export default defineConfig({
     ],
   ],
   safelist: [
-    "font-display",
+    "font-noto",
     "font-text",
   ]
 });
